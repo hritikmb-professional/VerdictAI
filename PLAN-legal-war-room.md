@@ -1,7 +1,7 @@
-# Legal War Room Project Plan
+# VerdictAI Project Plan
 
 ## Overview
-An autonomous, secure Electron-based desktop application acting as a legal strategy "War Room". It allows case management, local document analysis, and strategic recommendations using a multi-agent AI system (Gemini 3.1 Pro/Flash) with real-time debate visualization.
+An autonomous, secure Electron-based desktop application for intelligent legal case management and AI-powered legal strategy analysis. It allows case management, local document analysis, and strategic recommendations using a multi-agent AI system (Gemini 3.1 Pro/Flash) with real-time debate visualization.
 
 ## Project Type
 **DESKTOP (Electron + Web UI)** 

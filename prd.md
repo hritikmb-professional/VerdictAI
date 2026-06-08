@@ -1,4 +1,4 @@
-# Product Requirements Document: Local Legal War Room
+# Product Requirements Document: VerdictAI
 
 ## 1. Overview
 An autonomous, secure Electron-based desktop application that acts as a legal strategy "War Room." It allows users to manage legal cases, analyze evidence, and generate strategic recommendations using a multi-agent AI system.

@@ -1,4 +1,4 @@
-# Design Specifications: Legal War Room
+# Design Specifications: VerdictAI
 
 ## 1. Theme & Typography
 * **Strict Black-and-White Legal Theme:** The app must use a minimalist, high-contrast monochrome palette. Backgrounds are white or very light gray; text is black; borders are dark gray. NO vibrant colors. 
