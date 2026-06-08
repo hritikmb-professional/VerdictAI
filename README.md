@@ -10,7 +10,7 @@
 
 ---
 
-## 🚀 Core Features
+##  Core Features
 
 ### **Multi-Agent Autonomous Debate Arena**
 - 3-agent parallel reasoning system (Prosecution Analyst, Defense Strategist, Neutral Judge)
@@ -43,7 +43,7 @@
 
 ---
 
-## 💻 Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -56,7 +56,7 @@
 
 ---
 
-## 🎯 Performance Metrics
+##  Performance Metrics
 
 - **Case Extraction Accuracy:** 94.3% OCR accuracy on scanned documents
 - **Precedent Search Speed:** <500ms for retrieval across 50,000+ cases
@@ -66,7 +66,7 @@
 
 ---
 
-## 📋 System Architecture
+##  System Architecture
 
 ```
 ┌─────────────────────────────────────────────┐
@@ -86,7 +86,7 @@
 
 ---
 
-## 🛠️ Installation & Setup
+##  Installation & Setup
 
 ### Prerequisites
 - Node.js 18+
@@ -121,7 +121,7 @@
 
 ---
 
-## 📖 Usage
+##  Usage
 
 ### Creating a Case
 1. Click "Create Case" to upload FIR/evidence files
@@ -146,7 +146,7 @@
 
 ---
 
-## 🔬 AI & LLM Architecture
+##  AI & LLM Architecture
 
 ### Multi-Agent Orchestration
 - **Debate Manager:** Routes queries to 3 agents in parallel
@@ -166,7 +166,7 @@
 
 ---
 
-## 📊 Use Cases
+##  Use Cases
 
 ✅ **Criminal Defense Teams** - Strategic case analysis and precedent research  
 ✅ **Legal Aid Organizations** - Fast document generation for underserved clients  
@@ -175,7 +175,7 @@
 
 ---
 
-## 🔐 Privacy & Security
+##  Privacy & Security
 
 - **Offline-First:** No cloud dependencies, all data stays local
 - **Encrypted Storage:** Sensitive case data encrypted at rest
@@ -184,7 +184,7 @@
 
 ---
 
-## 🚀 Future Roadmap
+##  Future Roadmap
 
 - [ ] Support for international legal systems
 - [ ] Real-time collaboration between lawyers
@@ -193,35 +193,6 @@
 - [ ] Mobile app for case review on-the-go
 - [ ] Advanced analytics dashboard
 
----
-
-## 📄 License
-
-MIT License - See LICENSE file for details
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please:
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit changes (`git commit -m 'Add AmazingFeature'`)
-4. Push to branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## 👤 Author
-
-**Hritik M B**  
-- GitHub: [@hritikmb-professional](https://github.com/hritikmb-professional)
-- LinkedIn: [hritik-m-b-33b0a1314](https://linkedin.com/in/hritik-m-b-33b0a1314)
-- Email: hritikmb.professional@gmail.com
-
----
-
-## ⭐ Show your support
 
 Give a ⭐ if this project helped you!
 
